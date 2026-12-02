@@ -1,0 +1,23 @@
+# yrs for swift-client, written by swift-client/yswift-fork/scripts/build-xcframework.sh; do not edit.
+yrs: https://github.com/zshannon/y-crdt.git fix/client-id-u64-truncation 9f9e4f87e172465d4cea46e3c0db8817b37ca764
+uniffi: 0.27.3
+crate: swift-client/yswift-fork/lib fc4a7c07cc112d5955e91ffae047a8f756c09853 inputs-sha256 396d62ff8db0ae779f6c224d8fd83c514a8cc848c7314e7c285f282a226c7477
+Cargo.lock: sha256 3fc964f6b4e1d3668b95d9acb8a218b635e5af8c17144270f3a2187346e02d85
+lock path: android-client/native-build/yrs/Cargo.lock
+rustc: rustc 1.98.1 (48a229cea 2026-09-01)
+xcodebuild: Xcode 27.1 Build version 27A9269
+built: 2026-12-02T16:00:24Z
+commit: 6c983d54fbe708acb431ca177a43108f4c28e5eb
+file: swift/scaffold/yniffi.swift sha256 1a199d9a9e392fb22bb9c627820724d9d1ae2530b13f427b6cc43c9723d5025a bytes 164591
+file: swift/scaffold/yniffiFFI.h sha256 dbdcef147f3d076425956d7e53d30e6a38e02766b88677efec7090b37cf4870a bytes 100078
+file: swift/scaffold/yniffiFFI.modulemap sha256 71f2ff764c8217c49e4a8df26d93538c7c4bab9f265a6209ab11da3ad2cbd189 bytes 177
+file: yniffiFFI.xcframework/Info.plist sha256 77914b29f1f05c9ac25a5e6742f568d9c4ca3ba65d077a46f52cc957bd9205f4 bytes 1726
+file: yniffiFFI.xcframework/ios-arm64/Headers/module.modulemap sha256 71f2ff764c8217c49e4a8df26d93538c7c4bab9f265a6209ab11da3ad2cbd189 bytes 177
+file: yniffiFFI.xcframework/ios-arm64/Headers/yniffiFFI.h sha256 dbdcef147f3d076425956d7e53d30e6a38e02766b88677efec7090b37cf4870a bytes 100078
+file: yniffiFFI.xcframework/ios-arm64/libuniffi_yniffi.a sha256 dabb8aaca2e1c68eb4eaf6cde77d6047c73764516ee8bc3557eb3940712e902d bytes 7007048
+file: yniffiFFI.xcframework/ios-arm64_x86_64-simulator/Headers/module.modulemap sha256 71f2ff764c8217c49e4a8df26d93538c7c4bab9f265a6209ab11da3ad2cbd189 bytes 177
+file: yniffiFFI.xcframework/ios-arm64_x86_64-simulator/Headers/yniffiFFI.h sha256 dbdcef147f3d076425956d7e53d30e6a38e02766b88677efec7090b37cf4870a bytes 100078
+file: yniffiFFI.xcframework/ios-arm64_x86_64-simulator/libuniffi_yniffi.a sha256 9c9199b44d126c39cb577630fb8f1e9a3792e78fb734e6eabf1840d49a2e239b bytes 13774752
+file: yniffiFFI.xcframework/macos-arm64_x86_64/Headers/module.modulemap sha256 71f2ff764c8217c49e4a8df26d93538c7c4bab9f265a6209ab11da3ad2cbd189 bytes 177
+file: yniffiFFI.xcframework/macos-arm64_x86_64/Headers/yniffiFFI.h sha256 dbdcef147f3d076425956d7e53d30e6a38e02766b88677efec7090b37cf4870a bytes 100078
+file: yniffiFFI.xcframework/macos-arm64_x86_64/libuniffi_yniffi.a sha256 324b0a3198c9d3ae115f51d5c5a4da708746382345c7d4b975fa8c9dfe7e2e2c bytes 13863008

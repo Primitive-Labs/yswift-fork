@@ -29,9 +29,11 @@ var globalSwiftSettings: [PackageDescription.SwiftSetting] = []
 
 // Always use the local xcframework. The remote release (0.5.3) is out of date
 // with the scaffold code — we've patched map.get() and added observeUpdateV1.
-// To rebuild: cd lib && cargo build --target aarch64-apple-darwin --release
-// Then copy lib/target/aarch64-apple-darwin/release/libuniffi_yniffi.a into
-// lib/yniffiFFI.xcframework/macos-arm64_x86_64/
+// To rebuild every slice and the scaffold from the yrs lock the Android client
+// shares, run from the js-bao-wss root:
+//   bash swift-client/yswift-fork/scripts/build-xcframework.sh
+// lib/yniffiFFI.xcframework.VERSION records what it was built from; never copy
+// one slice in by hand.
 let FFIbinaryTarget: PackageDescription.Target = .binaryTarget(
     name: "yniffiFFI",
     path: "./lib/yniffiFFI.xcframework"

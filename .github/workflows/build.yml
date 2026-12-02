@@ -20,9 +20,9 @@ jobs:
     - name: Show Build Version
       run: xcodebuild -version
 
-    - name: Build XCFramework
-      run: ./scripts/build-xcframework.sh
-
+    # lib/yniffiFFI.xcframework is committed. It is built in the js-bao-wss
+    # monorepo from the yrs lock the Android client shares, which this
+    # repository does not carry (lib/yniffiFFI.xcframework.VERSION).
     - name: Build YSwift
       run: swift build
 
