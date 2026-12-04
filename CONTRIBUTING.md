@@ -26,6 +26,7 @@ The rough pattern of dependencies that are reflected in `Package.swift`:
 
 If you are working on any of the layers within the `lib` directory (the targets `yniffiFFI` or `Yniffi`) then set a local environment variable `YSWIFT_LOCAL` to true and regenerate the XCFramework using the script `scripts/build-xcframework.sh`.
 The script to build the XCFramework file expects that you have Rust installed locally.
+In this fork it runs only from the js-bao-wss monorepo, because it builds from the yrs lock the Android client shares (`android-client/native-build/yrs/Cargo.lock`) and records the result in `lib/yniffiFFI.xcframework.VERSION`; see `swift-client/docs/yswift-fork.md` there.
 For example, from the roof of the repository:
 
 ```bash
